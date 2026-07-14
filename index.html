@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>CleanHere — Контакты</title>
+    <!-- Подключаем иконки FontAwesome для кнопок -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      /* Общие стили и адаптивный фон с легким переливом для работы эффекта стекла */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        /* Радиальный градиент на фоне делает просвечивание кнопок более глубоким */
+        background-attachment: fixed;
+        color: #1a3020;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      /* Адаптивный контейнер под любые устройства */
+      .container {
+        width: 100%;
+        max-width: 420px;
+        padding: 30px 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      /* Адаптивный логотип */
+      .logo-container {
+        width: clamp(100px, 25vw, 140px);
+        height: clamp(100px, 25vw, 140px);
+        margin-bottom: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .logo-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: 50%;
+      }
+
+      /* Кнопки с оригинальным эффектом матового стекла Telegram */
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 16px 20px;
+        margin-bottom: 14px;
+        border-radius: 16px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 15px;
+        letter-spacing: 0.8px;
+        transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        box-sizing: border-box;
+
+        /* Светлый полупрозрачный градиент для эффекта стекла (70% на 30%) */
+        background: linear-gradient(
+          180deg,
+          rgba(220, 238, 222, 0.35) 0%,
+          rgba(147, 209, 168, 0.2) 100%
+        );
+
+        /* Цвет текста - глубокий темный */
+        color: #1a3020;
+
+        /* Сильное размытие заднего плана (как в Telegram) */
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+
+        /* Тонкая светлая граница для симуляции стеклянного ребра */
+        border: 1px solid rgba(255, 255, 255, 0.45);
+
+        /* Мягкая, рассеянная тень */
+        box-shadow:
+          0 8px 32px 0 rgba(26, 48, 32, 0.05),
+          inset 0 1px 1px rgba(255, 255, 255, 0.3);
+      }
+
+      /* Эффект при наведении и нажатии */
+      .btn:active {
+        transform: scale(0.97);
+        background: linear-gradient(
+          180deg,
+          rgba(220, 238, 222, 0.5) 0%,
+          rgba(147, 209, 168, 0.3) 100%
+        );
+        box-shadow:
+          0 4px 15px 0 rgba(26, 48, 32, 0.03),
+          inset 0 1px 1px rgba(255, 255, 255, 0.1);
+      }
+
+      .btn i {
+        font-size: 18px;
+        margin-right: 12px;
+      }
+
+      /* Список услуг, растянутый точно под ширину кнопок */
+      .services-list {
+        width: 100%;
+        margin-top: 25px;
+        box-sizing: border-box;
+      }
+
+      .service-item {
+        display: flex;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 16px;
+        line-height: 1.4;
+        letter-spacing: 0.2px;
+        width: 100%;
+      }
+
+      /* Стилизация SVG галочки */
+      .custom-check {
+        width: 22px;
+        height: 22px;
+        margin-right: 14px;
+        flex-shrink: 0;
+        fill: #1a3020;
+      }
+
+      /* Адаптивность для совсем маленьких экранов (например, iPhone 5/SE) */
+      @media (max-width: 340px) {
+        .container {
+          padding: 15px 10px;
+        }
+        .btn {
+          padding: 12px 15px;
+          font-size: 14px;
+        }
+        .service-item {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- ЛОГОТИП КОМПАНИИ -->
+      <div class="logo-container">
+        <!-- ========================================== -->
+        <!-- СЮДА ПИШИТЕ ПУТЬ К ВАШЕМУ ЛОГОТИПУ -->
+        <!-- Например: src="logo.png" или src="img/my-logo.svg" -->
+        <img src="logocleanhere.png" alt="CleanHere Logo" />
+        <!-- ========================================== -->
+      </div>
+
+      <!-- КНОПКИ СВЯЗИ -->
+      <a href="tel:+79000000000" class="btn">
+        <i class="fa-solid fa-phone"></i> ТЕЛЕФОН
+      </a>
+
+      <a href="https://instagram.com/ваш_ник" target="_blank" class="btn">
+        <i class="fa-brands fa-instagram"></i> INSTAGRAM
+      </a>
+
+      <a href="https://t.me/ваш_ник" target="_blank" class="btn">
+        <i class="fa-brands fa-telegram"></i> TELEGRAM
+      </a>
+
+      <a href="https://wa.me/79000000000" target="_blank" class="btn">
+        <i class="fa-brands fa-whatsapp"></i> WHATSAPP
+      </a>
+
+      <!-- СПИСОК УСЛУГ -->
+      <div class="services-list">
+        <div class="service-item">
+          <svg class="custom-check" viewBox="0 0 512 512">
+            <path
+              d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"
+            />
+          </svg>
+          генеральная уборка
+        </div>
+
+        <div class="service-item">
+          <svg class="custom-check" viewBox="0 0 512 512">
+            <path
+              d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"
+            />
+          </svg>
+          поддерживающий клининг
+        </div>
+
+        <div class="service-item">
+          <svg class="custom-check" viewBox="0 0 512 512">
+            <path
+              d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"
+            />
+          </svg>
+          химчистка мебели
+        </div>
+
+        <div class="service-item">
+          <svg class="custom-check" viewBox="0 0 512 512">
+            <path
+              d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"
+            />
+          </svg>
+          уборка после ремонта
+        </div>
+
+        <div class="service-item">
+          <svg class="custom-check" viewBox="0 0 512 512">
+            <path
+              d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"
+            />
+          </svg>
+          устранение плесени
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
